@@ -9,6 +9,9 @@ Criada por pessoas que nunca encontraram uma forma eficiente em aluguel de bicic
 
 *Diagrama de Caso de Uso da aplicação*
 
+
+__Link Vídeo Explicativo:__ https://www.youtube.com/watch?v=0toURYGjvqU
+
 ### Pedido
 Quando um Qrcode é escaneado. com sucesso, pelo aplicativo um pedido contendo as informações essenciais do locatário e da bicicleta a ser alugada são enviados para um servidor de processos na forma de um pacote de dados seguro denominado "Pedido".
 
