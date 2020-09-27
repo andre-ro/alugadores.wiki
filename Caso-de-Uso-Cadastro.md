@@ -49,3 +49,5 @@
 | 1) Cliente pede para se cadastrar | 2) Sistema exibe o formulário de cadastro (nome, email, cpf) |
 | 3) Cliente preenche o formulário  | 4) Sistema valida **[ERRO] Informações de Pagamento Invalido** |
 |                                   | 5) Sistema informa Informações de Pagamento Invalido |
+
+*Autor:* Eric Gomes Gregory
