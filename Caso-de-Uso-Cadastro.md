@@ -4,7 +4,7 @@
 
 | _                  | _   |
 |:-------------------|:----|
-| Identificador      | UC001 |
+| Identificador      | UC002 |
 | Nome               | Solicitar Cadastro |
 | Atores             | Cliente |
 | Sumário            | Permitir o cliente solicitar um cadastro de suas informações básicas na plataforma Alugadores |
