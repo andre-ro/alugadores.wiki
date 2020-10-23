@@ -28,7 +28,7 @@
 |                      | 5) Sistema informa que houve um erro no cadastro |
 |                      | 6) Sistema encerra o processo do aluguel |
 
-**Fluxo Alternativo - Passo 4 - Não recebeu a transferência**
+**Fluxo Alternativo - Passo 7 - Não recebeu a transferência**
 | Ações do Ator                    | Ações do Sistema |
 |:---------------------------------|:-----------------|
 |                                   | 8) Sistema informa que não recebeu a transferência |
