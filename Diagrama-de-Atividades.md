@@ -1,1 +1,0 @@
-![image1](https://i.ibb.co/tHtHxq6/Modelo-de-negocio-2.png)
