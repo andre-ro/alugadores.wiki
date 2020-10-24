@@ -1,1 +1,0 @@
-![image](https://i.ibb.co/fFcjG29/Caso-Uso-V2.png)
