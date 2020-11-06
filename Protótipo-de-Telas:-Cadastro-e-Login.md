@@ -14,6 +14,7 @@ Com esses dados a interface deve verificar o banco de dados da empresa Alugadore
 ## Login
 Nesta tela a interface de login contida na classe de usuário deve receber os dados dos campos: Nome e Senha.
 
+O sistema deve verificar se os dados dos campos condizem com dados do banco de dados e liberar o acesso para o cliente.
 
 ![](https://i.ibb.co/cwkx7KX/Cadastro-Telas.png)
 
