@@ -16,5 +16,5 @@ Nesta tela a interface de login contida na classe de usuário deve receber os da
 
 O sistema deve verificar se os dados dos campos condizem com dados do banco de dados e liberar o acesso para o cliente.
 
-![](https://i.ibb.co/cwkx7KX/Cadastro-Telas.png)
+![](https://i.ibb.co/jvShZB0/telas.png)
 
